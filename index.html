@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعي التفاعلي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- الحاوية الأساسية للموبايل -->
+    <main class="mobile-app">
+        
+        <header class="app-header">
+            <h1>نشاط القبطي(جزقيال)</h1>
+        </header>
+
+        <!-- قسم الفيديو -->
+         <!-- قسم الفيديو -->
+        <section class="card">
+            <!-- خلينا الحاوية دي متجاوبة عشان الفيديو يصغر ويكبر مع الموبايل -->
+            <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+                
+                <!-- ده كود اليوتيوب بتاعك بعد ما ظبطنا مقاساته للموبايل -->
+                <iframe 
+                    src="https://www.youtube.com/embed/h7eQXzaq6fg?si=8Gemij9MjytVNb9U"
+                    title="YouTube video player" 
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 15px;"
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+        <!-- قسم المعلومات 1 -->
+        <section class="card info-section">
+            <h2>معلومات سريعة </h2>
+            <p>اسم عبري معناه "الله يقوي". وهو أحد أبناء الأنبياء الكبار، ابن بوزي، ومن عشيرة كهنوتية (حزقيال 1: 3). ولد وكبر ونشأ في فلسطين، وربما في أورشليم في بيئة الهيكل، أثناء خدمة النبي أرميا. ثم حُمِل مسبيًا من يهوذا مع يهوياكين (579 ق.م.) ثماني سنوات بعد نفي دانيال</p>
+        </section>
+
+        <!-- قسم المعلومات 2 -->
+        <section class="card info-section">
+            <h2> قصة حزقيال</h2>
+            <p>عاش حزقيال كشاب ولاوي مسبي على ضفاف نهر خابور (تل أبيب) في أرض بابل.
+
+كان متزوجاً وله بيت خاص في أرض السبي بحلول السنة السادسة أو التاسعة للأسر.
+
+بدأت خدمته النبوية في السنة الخامسة لسبي يهوياكين، وقبل خراب هيكل أورشليم بسبع سنوات.
+
+دعاه الله للنبوة وهو في السنة الثلاثين من عمره، وهي السن التي يدخل فيها اللاويون الخدمة.
+
+تمتع بحرية النطق بالنبوة في الأسر، وكان شيوخ الشعب يرجعون إليه لأخذ النصيحة.
+
+استمع الشعب لكلماته لكنهم لم يتبعوها بأمانة في حياتهم العمليّة.
+
+كان على دراية تامة بتعاليم إرميا النبي، وأخذ استعاراته وخطاباته وطورها بصيغة أدبية نهائية.
+
+ركّز على مفاهيم التوبة والمسؤولية الفردية والقلب الجديد ورجاء المستقبل للمسبيين.
+
+امتد نشاطه النبوي لأكثر من 22 سنة، فيما يظل وقت وطريقة موته غير معروفين.</p>
+        </section>
+
+        <!-- قسم الأسئلة (الكويز) -->
+        <section class="card quiz-section">
+            <h2>اختبر معلوماتك</h2>
+            <form id="quiz-form">
+                
+                <!-- السؤال الأول -->
+                <div class="question-block">
+                    <p class="question-title">1. السؤال الأول:أين كان حزقيال النبي عندما رأى رؤياه الأولى الشهيرة ودعاه الرب للعمل النبوي في أرض السبي؟</p>
+                    <label><input type="radio" name="q1" value="a">عند نهر خابور في بابل</label>
+                    <label><input type="radio" name="q1" value="b"> في هيكل أورشليم</label>
+                    <label><input type="radio" name="q1" value="c"> عند نهر الأردن</label>
+                </div>
+
+                <!-- السؤال الثاني -->
+                <div class="question-block">
+                    <p class="question-title">2. السؤال الثاني:ما هي الصفة أو الوظيفة الأساسية التي اتصف بها حزقيال بن بوزي قبل وبعد دعوته للنبوة؟</p>
+                    <label><input type="radio" name="q2" value="a">كان ملكاً من سبط يهوذا</label>
+                    <label><input type="radio" name="q2" value="b"> كان كاهناً من سبط لاوي</label>
+                    <label><input type="radio" name="q2" value="c"> كان جندياً في جيش آحاب</label>
+                </div>
+
+                <!-- السؤال الثالث -->
+                <div class="question-block">
+                    <p class="question-title">3. السؤال الثالث:ما هي الرؤية النبوية الشهيرة التي رآها حزقيال وتنبأ فيها للروح لتسكن في الأجساد لتعبر عن رجوع شعب الله وإحيائهم؟</p>
+                    <label><input type="radio" name="q3" value="a">رؤية العليقة المشتعلة</label>
+                    <label><input type="radio" name="q3" value="b">رؤية وادي العظام اليابسة</label>
+                    <label><input type="radio" name="q3" value="c">رؤية مركبة إيليا النارية</label>
+                </div>
+
+                <button type="submit" class="submit-btn">تأكيد الإجابات</button>
+            </form>
+            
+            <!-- هنا ستظهر النتيجة (برافو أو حاول تاني) -->
+            <div id="quiz-result" class="result-box"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
